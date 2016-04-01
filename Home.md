@@ -10,6 +10,10 @@
 - profile (optional)
 
 ## Provider
+- first_name
+- last_name
+- nickname
+- address_number
 - service_1
 - facebook_name
 - phone_number
