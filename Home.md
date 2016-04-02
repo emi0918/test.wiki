@@ -2,26 +2,16 @@
 ## User
 - first_name
 - last_name
-- nickname
 - address_number
 - avator (optional)
 - facebook_name (optional)
 - skype_id (optional)
 - profile (optional)
-
-## Provider
-- first_name
-- last_name
-- nickname
-- address_number
-- service_1
-- facebook_name
-- phone_number
-- birth_year
+- phone_number (optional)
+- birth_year (optional)
 - birth_day (optional)
-- skype_id (optional)
-- profile (optional)
 - job (optional)
+- service_1 (optional)
 - service_2 (optional)
 - service_3 (optional)
 
