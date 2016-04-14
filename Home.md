@@ -17,6 +17,7 @@
 
 ## Service
 - title
+- category
 - content
 - price
 - photo_1
