@@ -17,11 +17,11 @@
 
 ## Service
 - title
+- content
 - price
 - photo_1
 - photo_2
 - photo_3
-- memo
 - provider_id
 - user_id
 
