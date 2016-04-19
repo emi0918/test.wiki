@@ -1,7 +1,8 @@
 # DB設計
 ## User
-- first_name
-- last_name
+-user_name
+((((- first_name
+- last_name)))
 - address_number
 - avator (optional)
 - facebook_name (optional)
