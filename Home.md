@@ -17,13 +17,13 @@
 - service_3 (optional)
 
 ## Providers
--storename
--phonenumber
--Email
--address
--hours
--holiday
--payment
+- storename
+- phonenumber
+- Email
+- address
+- hours
+- holiday
+- payment
 
 ## Service
 - title
