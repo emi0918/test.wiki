@@ -16,6 +16,15 @@
 - service_2 (optional)
 - service_3 (optional)
 
+## Providers
+-storename
+-phonenumber
+-Email
+-address
+-hours
+-holiday
+-payment
+
 ## Service
 - title
 - category
