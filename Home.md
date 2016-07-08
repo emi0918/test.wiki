@@ -4,13 +4,8 @@
 ((((- first_name
 - last_name)))
 - address_number
-- avator (optional)
-- facebook_name (optional)
-- skype_id (optional)
 - profile (optional)
 - phone_number (optional)
-- birth_year (optional)
-- birth_day (optional)
 - job (optional)
 - service_1 (optional)
 - service_2 (optional)
